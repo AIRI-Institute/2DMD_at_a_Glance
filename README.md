@@ -1,5 +1,7 @@
 # 2DMD at a Glance: An easy access, manipulation, visualization, and analysis of the datasets
 
+This repository is part of publication [Combined DFT/GNN analysis of compositional disorder and defects in MeX₂ (Me = Mo, W; X = S, Se) monolayers](https://doi.org/10.1088/2053-1583/aeb142).
+
 ## Introduction
 The rational design of new materials, as well as materials with desired and remarkable properties, is one of the central problems in modern computational chemistry and theoretical materials science. 
 In turn, two-dimensional (2D) materials represent an important subset of the whole library of all possible materials.
@@ -23,3 +25,21 @@ For plotting and statistical data visualization, the [Matplotlib](https://matplo
 To handle crystal structures, the [Pymatgen](https://pymatgen.org/) open-source Python library for materials analysis is used. 
 For parallel running, the [JobLib](https://joblib.readthedocs.io/en/stable/) toolbox for Python is reqired.
 To install (if needed), follow the installation tutorials.
+
+## Citation
+
+If you use this work, please cite the accompanying paper:
+
+```bibtex
+@article{Eremin2026DFTGNN,
+  title   = {Combined {DFT/GNN} analysis of compositional disorder and defects in {MeX$_2$} ({Me} = {Mo}, {W}; {X} = {S}, {Se}) monolayers},
+  author  = {Eremin, Roman A and Krautsou, Aliaksei V and Humonen, Innokentiy S and Ryabov, Alexander A and Khrabrov, Kuzma A and Dembitskiy, Artem D and Solovykh, Aleksandr A and Antropov, Aleksandr S and Efimov, Albert R and Novoselov, Kostya S and Budennyy, Semen A},
+  journal = {2D Materials},
+  year    = {2026},
+  volume  = {13},
+  number  = {4},
+  pages   = {045025},
+  doi     = {10.1088/2053-1583/aeb142},
+  url     = {https://doi.org/10.1088/2053-1583/aeb142}
+}
+```

@@ -28,7 +28,15 @@ To install (if needed), follow the installation tutorials.
 
 ## Citation
 
-If you use this work, please cite the accompanying paper:
+### Using the 2DMD datasets
+
+If you use the 2DMD datasets, please cite the original dataset publication:
+
+Huang, P., Lukin, R., et al. *Unveiling the complex structure-property correlation of defects in 2D materials based on high throughput datasets*. npj 2D Materials and Applications **7**, 6 (2023). https://doi.org/10.1038/s41699-023-00369-1
+
+### Using this code
+
+If you also use the code in this repository to access, process, visualize, or analyze the datasets, we would appreciate an additional citation to [2DMD_at_a_Glance](https://github.com/AIRI-Institute/2DMD_at_a_Glance) or to our accompanying paper below. This acknowledgment is in addition to the citation of the original dataset publication.
 
 ```bibtex
 @article{Eremin2026DFTGNN,
